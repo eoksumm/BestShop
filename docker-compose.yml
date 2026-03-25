@@ -1,0 +1,32 @@
+services:
+  bestshop_app:
+    build: .
+    container_name: bestshop_app
+    command: sh -c "npm run seed && npm start"
+    ports:
+      - "3000:3000"
+    environment:
+      - MONGO_URI=mongodb://bestshop_mongo:27017/bestshop
+      - STRIPE_SECRET_KEY=${STRIPE_SECRET_KEY}
+      - PORT=3000
+    depends_on:
+      - bestshop_mongo
+    networks:
+      - bestshop_net
+
+  bestshop_mongo:
+    image: mongo:7
+    container_name: bestshop_mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - bestshop_data:/data/db
+    networks:
+      - bestshop_net
+
+networks:
+  bestshop_net:
+    driver: bridge
+
+volumes:
+  bestshop_data:

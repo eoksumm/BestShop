@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BestShop</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="/css/style.css" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="/">
+        <i class="bi bi-basket2-fill me-2"></i>BestShop
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item"><a class="nav-link active" href="/">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="/products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="/add-product.html">Add Product</a></li>
+          <li class="nav-item"><a class="nav-link" href="/order-history.html">Orders</a></li>
+        </ul>
+        <a href="/checkout.html" class="btn btn-outline-light position-relative">
+          <i class="bi bi-cart3"></i> Cart
+          <span class="badge bg-danger rounded-pill position-absolute top-0 start-100 translate-middle" id="cart-count" style="display:none">0</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="pt-4 pb-2">
+      <div class="container">
+        <div class="position-relative overflow-hidden rounded-4 shadow-sm text-white" style="min-height: 350px;">
+          <img src="https://images.unsplash.com/photo-1542393545-10f5cde2c810?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80" alt="Tech Setup Banner" class="position-absolute w-100 h-100" style="object-fit: cover; object-position: center; filter: brightness(0.6);">
+          <div class="position-absolute top-50 start-0 translate-middle-y p-4 p-md-5 w-100 w-md-75 w-lg-50">
+            <span class="badge bg-primary mb-3 px-3 py-2 text-uppercase fw-bold shadow-sm">New Collection</span>
+            <h1 class="display-4 fw-bold mb-3" style="text-shadow: 1px 1px 4px rgba(0,0,0,0.5);">Discover Tech & Gear</h1>
+            <p class="lead mb-4 fw-medium text-light" style="text-shadow: 1px 1px 2px rgba(0,0,0,0.5);">Explore our latest arrivals and exclusive deals on the hottest tech products.</p>
+            <a href="/products.html" class="btn btn-light text-dark btn-lg fw-bold px-5 rounded-pill shadow">Shop Now &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-4">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="text-center p-4">
+              <i class="bi bi-truck fs-1 text-primary mb-3"></i>
+              <h5>Fast Shipping</h5>
+              <p class="text-muted">1-3 Day delivery | Free delivery on orders over $30</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="text-center p-4">
+              <i class="bi bi-shield-check fs-1 text-primary mb-3"></i>
+              <h5>Secure Payments</h5>
+              <p class="text-muted">PayPal checkout for safety</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="text-center p-4">
+              <i class="bi bi-arrow-counterclockwise fs-1 text-primary mb-3"></i>
+              <h5>Easy Returns</h5>
+              <p class="text-muted">30-day return policy</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="featured" class="py-5">
+      <div class="container">
+        <h2 class="text-center mb-5 fw-bold">Featured Products</h2>
+        <div class="row" id="featured-products">
+          <div class="text-center py-4">
+            <div class="spinner-border text-primary"></div>
+          </div>
+        </div>
+        <div class="text-center mt-4">
+          <a href="/products.html" class="btn btn-outline-primary">View All Products</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 border-top">
+      <div class="container">
+        <h2 class="text-center mb-4">Shop by Category</h2>
+        <div class="row g-3 justify-content-center">
+          <div class="col-6 col-md-3">
+            <a href="/products.html?category=Audio" class="card text-decoration-none text-center p-4 h-100 category-card shadow-sm">
+              <i class="bi bi-headphones fs-1 text-primary"></i>
+              <h6 class="mt-2 text-dark">Audio</h6>
+            </a>
+          </div>
+          <div class="col-6 col-md-3">
+            <a href="/products.html?category=Computers" class="card text-decoration-none text-center p-4 h-100 category-card shadow-sm">
+              <i class="bi bi-laptop fs-1 text-primary"></i>
+              <h6 class="mt-2 text-dark">Computers</h6>
+            </a>
+          </div>
+          <div class="col-6 col-md-3">
+            <a href="/products.html?category=Phones" class="card text-decoration-none text-center p-4 h-100 category-card shadow-sm">
+              <i class="bi bi-phone fs-1 text-primary"></i>
+              <h6 class="mt-2 text-dark">Phones</h6>
+            </a>
+          </div>
+          <div class="col-6 col-md-3">
+            <a href="/products.html?category=Accessories" class="card text-decoration-none text-center p-4 h-100 category-card shadow-sm">
+              <i class="bi bi-mouse fs-1 text-primary"></i>
+              <h6 class="mt-2 text-dark">Accessories</h6>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bg-dark text-white py-4 mt-5">
+    <div class="container text-center">
+      <p class="mb-1 fw-bold">&copy; 2026 BestShop.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/js/main.js"></script>
+  <script src="/js/products.js"></script>
+</body>
+</html>
