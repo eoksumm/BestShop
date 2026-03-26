@@ -1,4 +1,4 @@
-# BestShop - E-Commerce Project
+# BestShop - E-Commerce Web Application
 
 This is my individual project for the B204 App & Web Development course. A full-stack tech store where you can browse, add, search, and buy gadgets using a test payment system.
 
